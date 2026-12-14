@@ -9,6 +9,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: Jacoai/demo-action@v1
+      - uses: Jacoai/demo-action@7ddfc8c533c6d1d47e1269b223d25db715e7c527
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
